@@ -1,0 +1,90 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\luisf\\OneDrive\\Desktop\\HdeLeon\\Restaurante.App\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6E331FDE-743C-4544-AC3D-CE587A961721}|Restaurante.App\\Restaurante.App.csproj|C:\\Users\\luisf\\OneDrive\\Desktop\\HdeLeon\\Restaurante.App\\restaurante.app\\flormanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E331FDE-743C-4544-AC3D-CE587A961721}|Restaurante.App\\Restaurante.App.csproj|solutionrelative:restaurante.app\\flormanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E331FDE-743C-4544-AC3D-CE587A961721}|Restaurante.App\\Restaurante.App.csproj|c:\\users\\luisf\\onedrive\\desktop\\hdeleon\\restaurante.app\\restaurante.app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E331FDE-743C-4544-AC3D-CE587A961721}|Restaurante.App\\Restaurante.App.csproj|solutionrelative:restaurante.app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E331FDE-743C-4544-AC3D-CE587A961721}|Restaurante.App\\Restaurante.App.csproj|C:\\Users\\luisf\\OneDrive\\Desktop\\HdeLeon\\Restaurante.App\\restaurante.app\\floristeria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E331FDE-743C-4544-AC3D-CE587A961721}|Restaurante.App\\Restaurante.App.csproj|solutionrelative:restaurante.app\\floristeria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E331FDE-743C-4544-AC3D-CE587A961721}|Restaurante.App\\Restaurante.App.csproj|C:\\Users\\luisf\\OneDrive\\Desktop\\HdeLeon\\Restaurante.App\\restaurante.app\\flor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E331FDE-743C-4544-AC3D-CE587A961721}|Restaurante.App\\Restaurante.App.csproj|solutionrelative:restaurante.app\\flor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FlorManager.cs",
+              "DocumentMoniker": "C:\\Users\\luisf\\OneDrive\\Desktop\\HdeLeon\\Restaurante.App\\Restaurante.App\\FlorManager.cs",
+              "RelativeDocumentMoniker": "Restaurante.App\\FlorManager.cs",
+              "ToolTip": "C:\\Users\\luisf\\OneDrive\\Desktop\\HdeLeon\\Restaurante.App\\Restaurante.App\\FlorManager.cs",
+              "RelativeToolTip": "Restaurante.App\\FlorManager.cs",
+              "ViewState": "AgIAAOUAAAAAAAAAAAAwwAIBAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T01:52:36.093Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Floristeria.cs",
+              "DocumentMoniker": "C:\\Users\\luisf\\OneDrive\\Desktop\\HdeLeon\\Restaurante.App\\Restaurante.App\\Floristeria.cs",
+              "RelativeDocumentMoniker": "Restaurante.App\\Floristeria.cs",
+              "ToolTip": "C:\\Users\\luisf\\OneDrive\\Desktop\\HdeLeon\\Restaurante.App\\Restaurante.App\\Floristeria.cs",
+              "RelativeToolTip": "Restaurante.App\\Floristeria.cs",
+              "ViewState": "AgIAADUBAAAAAAAAAAAAAMkBAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T01:10:53.892Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Flor.cs",
+              "DocumentMoniker": "C:\\Users\\luisf\\OneDrive\\Desktop\\HdeLeon\\Restaurante.App\\Restaurante.App\\Flor.cs",
+              "RelativeDocumentMoniker": "Restaurante.App\\Flor.cs",
+              "ToolTip": "C:\\Users\\luisf\\OneDrive\\Desktop\\HdeLeon\\Restaurante.App\\Restaurante.App\\Flor.cs",
+              "RelativeToolTip": "Restaurante.App\\Flor.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T01:00:00.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\luisf\\OneDrive\\Desktop\\HdeLeon\\Restaurante.App\\Restaurante.App\\Program.cs",
+              "RelativeDocumentMoniker": "Restaurante.App\\Program.cs",
+              "ToolTip": "C:\\Users\\luisf\\OneDrive\\Desktop\\HdeLeon\\Restaurante.App\\Restaurante.App\\Program.cs",
+              "RelativeToolTip": "Restaurante.App\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGwAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T01:44:25.914Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
